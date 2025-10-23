@@ -1,0 +1,51 @@
+/* Modal overlay */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+/* Modal window */
+.modal-window {
+  background: #fff;
+  border-radius: 12px;
+  min-width: 320px;
+  max-width: 95vw;
+  padding: 30px 22px 18px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.14);
+  text-align: center;
+  animation: modal-fade-in 0.22s;
+}
+
+/* Animation */
+@keyframes modal-fade-in {
+  from { transform: scale(0.98); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Modal close button */
+.modal-close-btn {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 7px 16px;
+  cursor: pointer;
+  font-weight: 500;
+  margin-top: 8px;
+}
+
+.modal-close-btn:hover {
+  background: #60a5fa;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 18px;
+}

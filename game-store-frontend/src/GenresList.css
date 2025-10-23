@@ -1,0 +1,139 @@
+.genres-container {
+  max-width: 900px;
+  margin: 50px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.genres-container h2 {
+  text-align: center;
+  color: #2563eb;
+  margin-bottom: 25px;
+}
+
+/* 🔹 Forma za dodavanje */
+.genre-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 25px;
+  gap: 10px;
+}
+
+.genre-form input {
+  width: 60%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: border-color 0.2s;
+}
+
+.genre-form input:focus {
+  border-color: #2563eb;
+  outline: none;
+}
+
+.genre-form button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.genre-form button:hover {
+  background: #1d4ed8;
+}
+
+/* 🔹 Tabela */
+.genre-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 15px;
+}
+
+.genre-table th,
+.genre-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.genre-table th {
+  background: #2563eb;
+  color: white;
+  text-align: left;
+}
+
+.genre-table tr:hover {
+  background: #f9fafb;
+}
+
+/* 🔹 Dugmići */
+.genre-table button {
+  border: none;
+  border-radius: 6px;
+  padding: 7px 12px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.genre-table button:first-child {
+  background-color: #3b82f6;
+  color: #fff;
+}
+
+.genre-table button:first-child:hover {
+  background-color: #2563eb;
+}
+
+.genre-table button:last-child {
+  background-color: #ef4444;
+  color: #fff;
+  margin-left: 6px;
+}
+
+.genre-table button:last-child:hover {
+  background-color: #dc2626;
+}
+
+/* 🔹 Input u edit modu */
+.genre-edit-input {
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  width: 100%;
+}
+
+/* 🔹 Poruka kada nema žanrova */
+.no-genres {
+  text-align: center;
+  color: #6b7280;
+  font-style: italic;
+  margin-top: 20px;
+}
+
+/* 🔹 Responsivnost */
+@media (max-width: 600px) {
+  .genre-form {
+    flex-direction: column;
+  }
+
+  .genre-form input {
+    width: 100%;
+  }
+
+  .genre-table th,
+  .genre-table td {
+    padding: 8px;
+    font-size: 14px;
+  }
+}

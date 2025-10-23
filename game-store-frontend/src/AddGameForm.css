@@ -1,0 +1,79 @@
+/* AddGameForm styles */
+
+.addgame-form-container {
+  max-width: 500px;
+  margin: 0 auto 30px auto;
+  padding: 28px 18px;
+  background: #f8fafc;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.addgame-form-title {
+  text-align: center;
+  color: #2563eb;
+  font-size: 1.7rem;
+  margin-bottom: 18px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+.addgame-form-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.addgame-form-form label {
+  font-weight: 500;
+  margin-right: 8px;
+}
+
+.addgame-form-form input,
+.addgame-form-form select {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #fff;
+  font-size: 1rem;
+  margin-left: 10px;
+  margin-bottom: 6px;
+  transition: border 0.2s;
+}
+
+.addgame-form-form input:focus,
+.addgame-form-form select:focus {
+  border: 1.5px solid #2563eb;
+}
+
+.addgame-form-form button[type="submit"] {
+  margin-top: 12px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.09rem;
+  cursor: pointer;
+  box-shadow: 0 1px 6px rgba(37,99,235,0.08);
+  transition: background 0.2s;
+}
+
+.addgame-form-form button[type="submit"]:hover {
+  background: #60a5fa;
+}
+
+@media (max-width: 600px) {
+  .addgame-form-container {
+    padding: 10px 2px;
+  }
+  .addgame-form-title {
+    font-size: 1.2rem;
+  }
+  .addgame-form-form input,
+  .addgame-form-form select {
+    font-size: 0.97rem;
+    margin-left: 4px;
+  }
+}

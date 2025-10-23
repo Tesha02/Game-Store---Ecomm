@@ -1,0 +1,676 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\repositories\\publisherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\repositories\\publisherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\repositories\\gamerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\repositories\\gamerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\migrations\\20251001174636_initial migration1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\migrations\\20251001174636_initial migration1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\helpers\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\helpers\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\fon 4. godina\\1.semestar\\projektovanje softvera\\PROJEKAT\\ProjekatZavrsni\\Server.Core\\Server.Core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\helpers\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\helpers\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\services\\gameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\services\\gameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\controllers\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\controllers\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\services\\interfaces\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\services\\interfaces\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\repositories\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\repositories\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\data\\gamestorecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\data\\gamestorecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\dto\\orderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\dto\\orderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\dto\\orderitemcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\dto\\orderitemcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\dto\\ordercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\dto\\ordercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\dto\\gamecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\dto\\gamecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\services\\interfaces\\igameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\services\\interfaces\\igameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\repositories\\interfaces\\ipublisherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\repositories\\interfaces\\ipublisherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\dto\\publisherdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\dto\\publisherdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\controllers\\genrecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\controllers\\genrecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\repositories\\genrerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\repositories\\genrerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\repositories\\interfaces\\igenrerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\repositories\\interfaces\\igenrerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\gamestoreprojekat.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\gamestoreprojekat.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\models\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\models\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|d:\\fon 4. godina\\1.semestar\\napredne .net tehnologije\\projekat\\gamestoreprojekat\\gamestoreprojekat\\migrations\\20251001174455_initial migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EFE4656-A02A-4DB4-8607-320280AA91B6}|GameStoreProjekat\\GameStoreProjekat.csproj|solutionrelative:gamestoreprojekat\\migrations\\20251001174455_initial migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Helpers\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Helpers\\PasswordHasher.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Helpers\\PasswordHasher.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Helpers\\PasswordHasher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T01:28:29.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GameRepository.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Repositories\\GameRepository.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Repositories\\GameRepository.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Repositories\\GameRepository.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Repositories\\GameRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T15:06:21.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PublisherRepository.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Repositories\\PublisherRepository.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Repositories\\PublisherRepository.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Repositories\\PublisherRepository.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Repositories\\PublisherRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T15:54:29.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Repositories\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Repositories\\OrderRepository.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Repositories\\OrderRepository.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Repositories\\OrderRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T00:01:04.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Services\\OrderService.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Services\\OrderService.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Services\\OrderService.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAkwF8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:23:03.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Services\\UserService.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Services\\UserService.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T16:56:04.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20251001174636_Initial Migration1.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Migrations\\20251001174636_Initial Migration1.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Migrations\\20251001174636_Initial Migration1.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Migrations\\20251001174636_Initial Migration1.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Migrations\\20251001174636_Initial Migration1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T17:46:36.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Program.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Program.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Program.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Program.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAQwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T17:41:16.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Server.Core.csproj",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\projektovanje softvera\\PROJEKAT\\ProjekatZavrsni\\Server.Core\\Server.Core.csproj",
+              "RelativeDocumentMoniker": "..\\..\\..\\projektovanje softvera\\PROJEKAT\\ProjekatZavrsni\\Server.Core\\Server.Core.csproj",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\projektovanje softvera\\PROJEKAT\\ProjekatZavrsni\\Server.Core\\Server.Core.csproj",
+              "RelativeToolTip": "..\\..\\..\\projektovanje softvera\\PROJEKAT\\ProjekatZavrsni\\Server.Core\\Server.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-17T18:47:40.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "JwtSettings.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Helpers\\JwtSettings.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Helpers\\JwtSettings.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Helpers\\JwtSettings.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Helpers\\JwtSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T22:16:46.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\appsettings.json",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\appsettings.json",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\appsettings.json",
+              "RelativeToolTip": "GameStoreProjekat\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-12T22:17:07.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Services\\AuthService.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Services\\AuthService.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Services\\AuthService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAADwvyEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T22:18:21.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAArwBkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T22:23:02.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\DTO\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\DTO\\RegisterDto.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\DTO\\RegisterDto.cs",
+              "RelativeToolTip": "GameStoreProjekat\\DTO\\RegisterDto.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T22:26:41.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Controllers\\OrderController.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBUAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T00:10:43.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\DTO\\LoginDto.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\DTO\\LoginDto.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\DTO\\LoginDto.cs",
+              "RelativeToolTip": "GameStoreProjekat\\DTO\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T22:27:01.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Services\\Interfaces\\IOrderService.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Services\\Interfaces\\IOrderService.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Services\\Interfaces\\IOrderService.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Services\\Interfaces\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:22:04.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Models\\User.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Models\\User.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Models\\User.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Models\\User.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwAsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T09:50:09.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GameService.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Services\\GameService.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Services\\GameService.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Services\\GameService.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Services\\GameService.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAowDUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:52:14.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Repositories\\Interfaces\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Repositories\\Interfaces\\IOrderRepository.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Repositories\\Interfaces\\IOrderRepository.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Repositories\\Interfaces\\IOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:33:13.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Models\\Order.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Models\\Order.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:51:24.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "GameController.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Controllers\\GameController.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Controllers\\GameController.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Controllers\\GameController.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Controllers\\GameController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T17:59:14.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GameStoreContext.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Data\\GameStoreContext.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Data\\GameStoreContext.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Data\\GameStoreContext.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Data\\GameStoreContext.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:27:55.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "OrderItemDto.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\DTO\\OrderItemDto.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\DTO\\OrderItemDto.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\DTO\\OrderItemDto.cs",
+              "RelativeToolTip": "GameStoreProjekat\\DTO\\OrderItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:24:00.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "OrderItemCreateDto.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\DTO\\OrderItemCreateDto.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\DTO\\OrderItemCreateDto.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\DTO\\OrderItemCreateDto.cs",
+              "RelativeToolTip": "GameStoreProjekat\\DTO\\OrderItemCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T22:38:51.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "OrderCreateDto.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\DTO\\OrderCreateDto.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\DTO\\OrderCreateDto.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\DTO\\OrderCreateDto.cs",
+              "RelativeToolTip": "GameStoreProjekat\\DTO\\OrderCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T22:38:26.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "GameCreateDto.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\DTO\\GameCreateDto.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\DTO\\GameCreateDto.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\DTO\\GameCreateDto.cs",
+              "RelativeToolTip": "GameStoreProjekat\\DTO\\GameCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T13:30:11.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Controllers\\UserController.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Controllers\\UserController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwDQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T17:23:37.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Services\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Services\\Interfaces\\IUserService.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Services\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Services\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T16:55:47.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Repositories\\UserRepository.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwBkAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T16:49:46.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IPublisherRepository.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Repositories\\Interfaces\\IPublisherRepository.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Repositories\\Interfaces\\IPublisherRepository.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Repositories\\Interfaces\\IPublisherRepository.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Repositories\\Interfaces\\IPublisherRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T16:50:23.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "PublisherDto.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\DTO\\PublisherDto.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\DTO\\PublisherDto.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\DTO\\PublisherDto.cs",
+              "RelativeToolTip": "GameStoreProjekat\\DTO\\PublisherDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T16:46:07.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "GenreRepository.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Repositories\\GenreRepository.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Repositories\\GenreRepository.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Repositories\\GenreRepository.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Repositories\\GenreRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBkAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T15:55:53.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IGameService.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Services\\Interfaces\\IGameService.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Services\\Interfaces\\IGameService.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Services\\Interfaces\\IGameService.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Services\\Interfaces\\IGameService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T13:28:00.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "GenreController.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Controllers\\GenreController.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Controllers\\GenreController.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Controllers\\GenreController.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Controllers\\GenreController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T13:18:09.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IGenreRepository.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Repositories\\Interfaces\\IGenreRepository.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Repositories\\Interfaces\\IGenreRepository.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Repositories\\Interfaces\\IGenreRepository.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Repositories\\Interfaces\\IGenreRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T15:55:08.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Game.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Models\\Game.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Models\\Game.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Models\\Game.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Models\\Game.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T17:37:03.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "GameStoreProjekat.http",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\GameStoreProjekat.http",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\GameStoreProjekat.http",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\GameStoreProjekat.http",
+              "RelativeToolTip": "GameStoreProjekat\\GameStoreProjekat.http",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAUwA0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-10-07T12:00:35.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T18:00:19.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "20251001174455_Initial Migration.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Migrations\\20251001174455_Initial Migration.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\Migrations\\20251001174455_Initial Migration.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\Migrations\\20251001174455_Initial Migration.cs",
+              "RelativeToolTip": "GameStoreProjekat\\Migrations\\20251001174455_Initial Migration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T17:44:55.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "GameStoreProjekat\\WeatherForecast.cs",
+              "ToolTip": "D:\\fon 4. godina\\1.semestar\\Napredne .NET tehnologije\\Projekat\\GameStoreProjekat\\GameStoreProjekat\\WeatherForecast.cs",
+              "RelativeToolTip": "GameStoreProjekat\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T17:03:57.812Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

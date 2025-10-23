@@ -1,0 +1,168 @@
+/* GamesList page styles */
+
+.gameslist-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 16px;
+  background: #f8fafc;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+}
+
+.gameslist-title {
+  text-align: center;
+  color: #2563eb;
+  font-size: 2.2rem;
+  margin-bottom: 22px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.gameslist-controls {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 15px;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.gameslist-controls input[type="text"] {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 1rem;
+  outline: none;
+  background: #fff;
+  transition: border 0.2s;
+}
+.gameslist-controls input[type="text"]:focus {
+  border: 1.5px solid #2563eb;
+}
+
+.gameslist-controls select {
+  padding: 7px 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 1rem;
+  background: #fff;
+  transition: border 0.2s;
+}
+.gameslist-controls select:focus {
+  border: 1.5px solid #2563eb;
+}
+
+/* Table styles */
+.gameslist-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.gameslist-table th,
+.gameslist-table td {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 10px 14px;
+  text-align: left;
+}
+
+.gameslist-table th {
+  background: #2563eb;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.05rem;
+  letter-spacing: 1px;
+}
+
+.gameslist-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Action buttons */
+.gameslist-actions button {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-right: 6px;
+  transition: background 0.2s;
+}
+
+.gameslist-actions button:last-child {
+  background: #ef4444;
+}
+
+.gameslist-actions button:hover {
+  opacity: 0.88;
+}
+
+/* Edit form styles */
+.gameslist-edit-form {
+  margin-top: 30px;
+  padding: 16px 18px;
+  background: #f1f5f9;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.gameslist-edit-form label {
+  font-weight: 500;
+  margin-right: 8px;
+}
+
+.gameslist-edit-form input,
+.gameslist-edit-form select {
+  padding: 7px 10px;
+  border-radius: 7px;
+  border: 1px solid #cbd5e1;
+  margin-bottom: 10px;
+  margin-right: 12px;
+  font-size: 1rem;
+  background: #fff;
+}
+
+.gameslist-edit-form input:focus,
+.gameslist-edit-form select:focus {
+  border: 1.5px solid #2563eb;
+}
+
+.gameslist-edit-form button {
+  margin-top: 10px;
+  margin-right: 10px;
+  padding: 7px 14px;
+  border-radius: 7px;
+  border: none;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.gameslist-edit-form button:last-child {
+  background: #ef4444;
+}
+
+.gameslist-edit-form button:hover {
+  opacity: 0.90;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .gameslist-container {
+    padding: 10px 2px;
+  }
+  .gameslist-table th,
+  .gameslist-table td {
+    padding: 8px 6px;
+    font-size: 0.97rem;
+  }
+  .gameslist-title {
+    font-size: 1.5rem;
+  }
+}

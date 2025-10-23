@@ -1,0 +1,22 @@
+@GameStoreProjekat_HostAddress = http://localhost:5091
+
+GET {{GameStoreProjekat_HostAddress}}/Game/
+Accept: application/json
+
+###
+GET {{GameStoreProjekat_HostAddress}}/Game/2
+Accept: application/json
+###
+POST {{GameStoreProjekat_HostAddress}}/Game/
+Content-Type: application/json
+
+{
+  "title": "FF",
+  "description": "adasdas",
+  "price": 15,
+  "releaseDate": "2025-10-07T11:40:37.062Z",
+  "genreId": 2,
+  "publisherId": 1
+}
+
+

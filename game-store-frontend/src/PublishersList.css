@@ -1,0 +1,140 @@
+/* PublishersList page styles */
+
+.publisherslist-container {
+  max-width: 700px;
+  margin: 40px auto 0 auto;
+  padding: 28px 18px;
+  background: #f8fafc;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.10);
+}
+
+.publisherslist-title {
+  text-align: center;
+  color: #2563eb;
+  font-size: 1.7rem;
+  margin-bottom: 18px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+.publisherslist-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+.publisherslist-form input[type="text"] {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #fff;
+  font-size: 1rem;
+  transition: border 0.2s;
+}
+
+.publisherslist-form input[type="text"]:focus {
+  border: 1.5px solid #2563eb;
+}
+
+.publisherslist-form button[type="submit"] {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.09rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.publisherslist-form button[type="submit"]:hover {
+  background: #60a5fa;
+}
+
+/* Table styles */
+.publisherslist-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.publisherslist-table th,
+.publisherslist-table td {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 10px 14px;
+  text-align: left;
+}
+
+.publisherslist-table th {
+  background: #2563eb;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.05rem;
+  letter-spacing: 1px;
+}
+
+.publisherslist-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Edit form inputs */
+.publisherslist-table input[type="text"] {
+  padding: 7px 10px;
+  border-radius: 7px;
+  border: 1px solid #cbd5e1;
+  background: #fff;
+  font-size: 1rem;
+  margin-bottom: 2px;
+  transition: border 0.2s;
+}
+
+.publisherslist-table input[type="text"]:focus {
+  border: 1.5px solid #2563eb;
+}
+
+/* Action buttons */
+.publisherslist-actions button {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-right: 6px;
+  transition: background 0.2s;
+}
+
+.publisherslist-actions button:last-child {
+  background: #ef4444;
+}
+
+.publisherslist-actions button:hover {
+  opacity: 0.88;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .publisherslist-container {
+    padding: 10px 2px;
+  }
+  .publisherslist-title {
+    font-size: 1.2rem;
+  }
+  .publisherslist-table th,
+  .publisherslist-table td {
+    padding: 8px 6px;
+    font-size: 0.97rem;
+  }
+  .publisherslist-form input,
+  .publisherslist-form button {
+    font-size: 0.97rem;
+  }
+}
